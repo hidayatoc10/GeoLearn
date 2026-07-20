@@ -1,0 +1,79 @@
+name: golearn
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  provider: ^6.1.5+1
+  google_sign_in: ^5.4.4
+  font_awesome_flutter: ^10.7.0
+  url_launcher: ^6.3.2
+  awesome_bottom_bar: ^1.2.4
+  intl: ^0.20.2
+  youtube_player_flutter: ^9.1.3
+  youtube_explode_dart: ^3.0.5
+  connectivity_plus: ^7.1.1
+  internet_connection_checker_plus: ^3.0.0
+  syncfusion_flutter_pdfviewer: ^29.2.11
+  cached_network_image: ^3.4.1
+  flutter_spinkit: ^5.2.1
+  shimmer_animation: ^2.2.2+1
+  http: ^1.6.0
+  loading_animation_widget: ^1.3.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_file_downloader: ^2.1.1
+  permission_handler: ^12.0.2
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "lib/assets/images/icon/1024.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/gambar3.png
+    - lib/assets/images/gambar4.png
+    - lib/assets/images/gambar5.png
+    - lib/assets/images/gambar6.png
+    - lib/assets/images/gambar7.png
+    - lib/assets/images/gambar8.png
+    - lib/assets/images/gambar9.jpg
+    - lib/assets/images/logo_1.png
+    - lib/assets/images/logo_2.png
+    - lib/assets/images/jam_pasir-01.png
+    - lib/assets/images/crown-01.png
+    - lib/assets/images/qris.png
+    - lib/assets/images/dana.png
+    - lib/assets/images/shopee.png
+    - lib/assets/images/gopay.png
+    - lib/assets/images/JamWaktu.png
+    - lib/assets/images/icon-3.jpg
+    - lib/assets/images/wa.png
+    - lib/assets/images/email.png
+    - lib/assets/images/Group_5.png
+    - lib/assets/images/Crown.png
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: lib/assets/fonts/Poppins-Regular.ttf
+        - asset: lib/assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/Poppins-Bold.ttf
+          weight: 700

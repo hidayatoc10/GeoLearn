@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "826463579742",
+    "project_id": "geolearn-e54c2",
+    "storage_bucket": "geolearn-e54c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826463579742:android:4ae1ebae7ccffa22414ecf",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_lidm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "826463579742-sn1f6r9pnva8b9t2eo9qusacf63p7me9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjcinQ3k8A4fsxXwa8xaptuShOz1bZbhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "826463579742-sn1f6r9pnva8b9t2eo9qusacf63p7me9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "826463579742-97pd3emuom8nl4d0fduvggghi5m2mohk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.golearn"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826463579742:android:937b3ceace1d3d72414ecf",
+        "android_client_info": {
+          "package_name": "com.example.golearn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "826463579742-pj79r379k4fhsg6cupdkf96pbh2et1tl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.golearn",
+            "certificate_hash": "801b29b5100c623088815af75f1e73e2fcd4e910"
+          }
+        },
+        {
+          "client_id": "826463579742-sn1f6r9pnva8b9t2eo9qusacf63p7me9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjcinQ3k8A4fsxXwa8xaptuShOz1bZbhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "826463579742-sn1f6r9pnva8b9t2eo9qusacf63p7me9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "826463579742-97pd3emuom8nl4d0fduvggghi5m2mohk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.golearn"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
